@@ -211,9 +211,9 @@ Notes:
 -Repeat for error.html
 -Make sure the path names match.
 
-terraform Validate
-terraform Plan
-terraform Apply- yes
+terraform validate
+terraform plan
+terraform apply and then enter yes at prompt
 
 All should be created fine. Check errors if any.
 Go to output and Static S3 Website link should show. Click and Open for verification

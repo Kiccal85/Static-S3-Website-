@@ -113,8 +113,7 @@ Configuration that is Not Default Settings
 VS Code
 
  1. 0-Auth.tf- check for the right provider, version, region, source and make necessary edits
- # Terraform configuration block
-# This defines the minimum Terraform version and required providers
+ 
 terraform {
   required_version = ">= 1.0"
   
@@ -126,8 +125,7 @@ terraform {
   }
 }
 
-# AWS Provider configuration
-# This tells Terraform how to connect to AWS
+
 provider "aws" {
   region = "us-east-2"
   profile = "default"
@@ -213,12 +211,11 @@ Notes:
 -Repeat for error.html
 -Make sure the path names match.
 
-Terraform Validate
-Terraform Plan
-Terraform Apply- yes
+terraform Validate
+terraform Plan
+terraform Apply- yes
 
 All should be created fine. Check errors if any.
 Go to output and Static S3 Website link should show. Click and Open for verification
 
-Terraform Destroy
-----------------------------------------------------------------------------------------------------------------
+terraform destroy
